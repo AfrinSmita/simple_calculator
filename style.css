@@ -1,0 +1,191 @@
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Set background color for body and align the center */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+/* Container for the whole app */
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 380px;
+    width: 100%;
+}
+
+
+/* Calculator container */
+.calc {
+    background: #333;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+
+/* Brand section */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+
+.brand {
+    color: #fff;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #f2b632;
+    margin-right: 5px;
+}
+
+
+/* Calculator screen area */
+.display {
+    margin-bottom: 20px;
+}
+
+
+.history {
+    color: #aaa;
+    font-size: 12px;
+    height: 20px;
+    overflow: hidden;
+}
+
+
+.screen {
+    width: 100%;
+    padding: 15px;
+    font-size: 32px;
+    text-align: right;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+
+/* Calculator keys container */
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+
+/* Individual buttons */
+.key {
+    padding: 20px;
+    background-color: #444;
+    color: #fff;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+.key:hover {
+    background-color: #555;
+}
+
+
+.key:active {
+    background-color: #666;
+}
+
+
+/* Utility buttons like AC, backspace, percent */
+.key.util {
+    background-color: #f2b632;
+    color: #333;
+}
+
+
+.key.util:hover {
+    background-color: #f2a21f;
+}
+
+
+.key.util:active {
+    background-color: #f28000;
+}
+
+
+/* Operator buttons (+, -, *, /) */
+.key.op {
+    background-color: #f44;
+}
+
+
+.key.op:hover {
+    background-color: #e00;
+}
+
+
+.key.op:active {
+    background-color: #c00;
+}
+
+
+/* Equal button (=) */
+.key.eq {
+    background-color: #56ccf2;
+    grid-column: span 2;
+}
+
+
+.key.eq:hover {
+    background-color: #38a3d0;
+}
+
+
+.key.eq:active {
+    background-color: #1d8cbf;
+}
+
+
+/* Wide button (for +/-) */
+.key.wide {
+    grid-column: span 2;
+}
+
+
+/* Hint section */
+.hint {
+    color: #aaa;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
