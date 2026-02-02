@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mini Calculator</title>
+</head>
+<body>
+    <div class="app">
+        <div class="calc">
+            <div class="top">
+                <div class="brand">
+                    <span class="dot"></span>
+                    <span>Calculator</span>
+                </div>
+            </div>
+
+
+            <div class="display">
+                <div id="history" class="history"></div>
+                <input id="screen" class="screen" type="text" value="0">
+            </div>
+    
+            <div class="keys">
+                <button class="key util" data-action="clear">AC</button>
+                <button class="key util" data-action="backspace">X</button>
+                <button class="key util" data-action="percent">%</button>
+                <button class="key op" data-action="/">/</button>
+    
+                <button class="key" data-action="7">7</button>
+                <button class="key" data-action="8">8</button>
+                <button class="key" data-action="9">9</button>
+                <button class="key op" data-action="*">*</button>
+    
+                <button class="key" data-action="4">4</button>
+                <button class="key" data-action="5">5</button>
+                <button class="key" data-action="6">6</button>
+                <button class="key op" data-action="-">-</button>
+    
+                <button class="key" data-action="1">1</button>
+                <button class="key" data-action="2">2</button>
+                <button class="key" data-action="3">3</button>
+                <button class="key op" data-action="+">+</button>    
+    
+                <button class="key wide" data-action="toggleSign">+/-</button>
+                <button class="key" data-action="0">0</button>
+                <button class="key" data-action=".">.</button>
+                <button class="key eq" data-action="equals">=</button>           
+            </div>
+
+
+            <div class="hint">
+                Keyboard: 0-9, +,-,*,/,Enter(=), Backspace, Esc(AC)
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
